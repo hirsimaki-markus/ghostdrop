@@ -1,0 +1,4 @@
+# Local env (AWS credentials, etc.) — never commit
+.env
+.env.local
+.env.*.local

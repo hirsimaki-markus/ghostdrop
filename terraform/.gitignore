@@ -1,0 +1,20 @@
+# No remote state or CI: deploy and teardown from one machine with local state only. This is a 'production ready demo'.
+# State and lock file stay local; do not commit.
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.*
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+build/
+
+# Lambda Python (if running/testing locally)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
